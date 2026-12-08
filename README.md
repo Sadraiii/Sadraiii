@@ -107,7 +107,9 @@ I play World of Warcraft, and I contribute to the tools the community runs on.
   third-party server being up. Until the workflows have run once, they show their alt text.
   metrics.svg needs a token: see .github/workflows/metrics.yml.
 -->
+<!-- Uncomment once the METRICS_TOKEN secret is set and the Metrics workflow has run:
 <img src="metrics.svg" width="100%" alt="GitHub activity: contributions calendar, languages and recent activity (generated daily)" />
+-->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sadraiii/Sadraiii/output/snake-dark.svg" />
