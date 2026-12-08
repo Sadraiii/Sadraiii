@@ -17,9 +17,11 @@
   -->
 </p>
 
-I'm an electrical and automation engineer who ended up writing a lot of software. By day I work on the machines that grow silicon crystals: PLCs, servo drives, OPC UA, and the tools people use to watch over them. Outside that I build full applications end to end, from the database and the API to the screen someone actually touches.
+I'm an electrical and automation engineer who ended up writing a lot of software. By day, I work on the machines that grow silicon crystals: PLCs, servo drives, OPC UA, and the tools people use to watch over them. Outside that, I build full applications end to end, from the database and the API to the screen someone actually touches.
 
 I don't stick to one stack. A good share of my recent work is **C# and .NET**, but the projects below also run on **React and TypeScript**, **native Swift on iOS**, **Firebase**, and **Lua** inside other people's open-source addons. I pick the tool the problem needs, then make it tested and documented enough that someone else could pick it up.
+I am a curious person; therefore, I want to learn many languages, and many more to come! 
+The next step is more in-depth cybersecurity.
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.webp" /><img src="assets/stats-dark.webp" width="100%" alt="5 apps in public repos, 7 pull requests merged upstream, 590+ automated tests, 3 platforms: web, iOS and PLC" /></picture>
 
