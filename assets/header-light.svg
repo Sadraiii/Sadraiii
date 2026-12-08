@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Mahmud Al-Asadi</title>
+  <desc id="d">Software developer and automation engineer. C#, .NET, React, TypeScript, Swift.</desc>
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.2"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6"><stop offset="0" stop-color="#9D8CFF" stop-opacity="0.18"/><stop offset="1" stop-color="#9D8CFF" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E3E8EE" stroke-width="1"/></pattern>
+    <style>
+      .name{font:700 52px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;fill:#1F2328;letter-spacing:-0.5px}
+      .role{font:500 19px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;fill:#59636E;letter-spacing:0.3px}
+      .prompt{font:500 22px 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'Liberation Mono', monospace;fill:#D98C00}
+      .type{font:500 22px 'JetBrains Mono', 'SFMono-Regular', Consolas, Menlo, 'Liberation Mono', monospace;fill:#1F2328}
+      .trace{fill:none;stroke:#D98C00;stroke-width:1.5;stroke-opacity:0.35}
+      .pulse{fill:none;stroke:#D98C00;stroke-width:2;stroke-linecap:round;stroke-dasharray:28 600}
+      @media (prefers-reduced-motion: reduce){ .pulse, .cursor { display:none } }
+    </style>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="#FFFFFF"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow)"/>
+  <path class="trace" d="M760 40 H900 L940 80 H1120"/>
+  <path class="trace" d="M820 120 H960 L1000 160 H1160"/>
+  <path class="trace" d="M700 280 H880 L920 240 H1060 L1090 210 H1180"/>
+  <path class="trace" d="M980 20 V60 L1010 90 V130"/>
+  <path class="trace" d="M1080 300 V250 L1110 220 H1170"/>
+  <path class="pulse" d="M760 40 H900 L940 80 H1120"><animate attributeName="stroke-dashoffset" from="628" to="0" dur="5s" begin="0s" repeatCount="indefinite"/></path>
+  <path class="pulse" d="M820 120 H960 L1000 160 H1160"><animate attributeName="stroke-dashoffset" from="628" to="0" dur="6.5s" begin="1s" repeatCount="indefinite"/></path>
+  <path class="pulse" d="M700 280 H880 L920 240 H1060 L1090 210 H1180"><animate attributeName="stroke-dashoffset" from="628" to="0" dur="8s" begin="2s" repeatCount="indefinite"/></path>
+  <circle cx="1120" cy="80" r="4" fill="#FFFFFF" stroke="#D98C00" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="1160" cy="160" r="4" fill="#FFFFFF" stroke="#D98C00" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="1180" cy="210" r="4" fill="#FFFFFF" stroke="#D98C00" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="1010" cy="130" r="4" fill="#FFFFFF" stroke="#D98C00" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="1170" cy="220" r="4" fill="#FFFFFF" stroke="#D98C00" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="760" cy="40" r="4" fill="#FFFFFF" stroke="#D98C00" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="820" cy="120" r="4" fill="#FFFFFF" stroke="#D98C00" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="700" cy="280" r="4" fill="#FFFFFF" stroke="#D98C00" stroke-opacity="0.6" stroke-width="1.5"/>
+  <rect width="1200" height="320" rx="16" fill="url(#fade)"/>
+  <rect x="64" y="70" width="4" height="148" rx="2" fill="#D98C00"/>
+  <text x="92" y="112" class="name">Mahmud Al-Asadi</text>
+  <text x="94" y="150" class="role">SOFTWARE DEVELOPER  ·  AUTOMATION ENGINEER  ·  DENMARK</text>
+  <text x="90" y="214" class="prompt" text-anchor="end">›</text>
+  
+    <clipPath id="c0"><rect x="92" y="188" height="36" width="0">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;361;361;0;0" keyTimes="0;0.0875;0.2;0.2313;1"/>
+    </rect></clipPath>
+    <text x="92" y="214" clip-path="url(#c0)" class="type">C# and .NET on the back end</text>
+    <rect y="195" width="11" height="24" fill="#D98C00" class="cursor" x="92">
+      <animate attributeName="x" dur="16s" repeatCount="indefinite" values="92;453;453;92;92" keyTimes="0;0.0875;0.2;0.2313;1"/>
+      <animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" values="1;1;1;0;0" keyTimes="0;0.0875;0.2;0.2313;1"/>
+    </rect>
+    <clipPath id="c1"><rect x="92" y="188" height="36" width="0">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;466;466;0;0" keyTimes="0;0.25;0.3375;0.45;0.4813;1"/>
+    </rect></clipPath>
+    <text x="92" y="214" clip-path="url(#c1)" class="type">React and TypeScript in the browser</text>
+    <rect y="195" width="11" height="24" fill="#D98C00" class="cursor" x="92">
+      <animate attributeName="x" dur="16s" repeatCount="indefinite" values="92;92;558;558;92;92" keyTimes="0;0.25;0.3375;0.45;0.4813;1"/>
+      <animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;1;0;0" keyTimes="0;0.25;0.3375;0.45;0.4813;1"/>
+    </rect>
+    <clipPath id="c2"><rect x="92" y="188" height="36" width="0">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;255;255;0;0" keyTimes="0;0.5;0.5875;0.7;0.7312;1"/>
+    </rect></clipPath>
+    <text x="92" y="214" clip-path="url(#c2)" class="type">Swift on the iPhone</text>
+    <rect y="195" width="11" height="24" fill="#D98C00" class="cursor" x="92">
+      <animate attributeName="x" dur="16s" repeatCount="indefinite" values="92;92;347;347;92;92" keyTimes="0;0.5;0.5875;0.7;0.7312;1"/>
+      <animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;1;0;0" keyTimes="0;0.5;0.5875;0.7;0.7312;1"/>
+    </rect>
+    <clipPath id="c3"><rect x="92" y="188" height="36" width="0">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;453;453;0;0" keyTimes="0;0.75;0.8375;0.95;0.9812;1"/>
+    </rect></clipPath>
+    <text x="92" y="214" clip-path="url(#c3)" class="type">PLCs and OPC UA on the plant floor</text>
+    <rect y="195" width="11" height="24" fill="#D98C00" class="cursor" x="92">
+      <animate attributeName="x" dur="16s" repeatCount="indefinite" values="92;92;545;545;92;92" keyTimes="0;0.75;0.8375;0.95;0.9812;1"/>
+      <animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" values="0;1;1;1;0;0" keyTimes="0;0.75;0.8375;0.95;0.9812;1"/>
+    </rect>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="15.5" fill="none" stroke="#E3E8EE"/>
+</svg>

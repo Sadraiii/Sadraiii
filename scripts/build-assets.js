@@ -182,8 +182,10 @@ function languages(data, stamp) {
 </svg>`;
 }
 
-const langData = JSON.parse(fs.readFileSync(path.join(__dirname, 'languages.json'), 'utf8'));
-write('header.svg', banner());
-write('stack.svg', stack());
-write('languages.svg', languages(langData.rows, langData.stamp));
+const light = {
+  [C.bg]: '#FFFFFF', [C.border]: '#E3E8EE', [C.text]: '#1F2328', [C.muted]: '#59636E', [C.amber]: '#D98C00',
+};
+const header = banner();
+write('header.svg', header);
+write('header-light.svg', Object.entries(light).reduce((s, [a, b]) => s.split(a).join(b), header));
 console.log('ok');
