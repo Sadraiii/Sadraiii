@@ -1,19 +1,19 @@
 <!--
-  Profile README for github.com/Sadraiii.
-  Every graphic in /assets has a dark and a light version, picked by the visitor's GitHub theme.
-  Rebuild them with scripts/render.js (cards, stats, stack) and scripts/build-assets.js (header).
-  Search for "CUSTOMIZE" to find what you can still fill in.
+  Profile README for github.com/Sadraiii, drawn like an engineering sheet.
+  Every graphic has a light and a dark version, picked by the visitor's GitHub theme.
+  Rebuild them with: node scripts/render.js <folder with your cloned repos> <tmp dir>
+  (then convert the PNGs to WebP into assets/). Search for "CUSTOMIZE" for what's left to fill in.
 -->
 
-<a href="https://github.com/Sadraiii"><picture><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" /><img src="assets/header.svg" width="100%" alt="Mahmud Al-Asadi. Software developer and automation engineer in Denmark, working in C#, .NET, React, TypeScript and Swift." /></picture></a>
+<a href="https://github.com/Sadraiii"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><img src="assets/header-light.svg" width="100%" alt="Mahmud Al-Asadi. Automation engineer who writes software. By day, the machines that grow silicon crystals; the rest of the time, apps from the database to the screen." /></picture></a>
 
 <p align="center">
-  <a href="#featured-work"><img src="https://img.shields.io/badge/Featured%20work-0B0E14?style=for-the-badge&logo=github&logoColor=F5A524" alt="Featured work" /></a>
-  <a href="#open-source"><img src="https://img.shields.io/badge/Open%20source-0B0E14?style=for-the-badge&logo=git&logoColor=F5A524" alt="Open source" /></a>
-  <a href="#stack"><img src="https://img.shields.io/badge/Stack-0B0E14?style=for-the-badge&logo=stackshare&logoColor=F5A524" alt="Stack" /></a>
+  <a href="#selected-work"><img src="https://img.shields.io/badge/Selected%20work-16181B?style=flat-square" alt="Selected work" /></a>
+  <a href="#open-source"><img src="https://img.shields.io/badge/Open%20source-16181B?style=flat-square" alt="Open source" /></a>
+  <a href="#tools"><img src="https://img.shields.io/badge/Tools-16181B?style=flat-square" alt="Tools" /></a>
   <!-- CUSTOMIZE: fill in and move these out of the comment to show them
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0B0E14?style=for-the-badge&logo=linkedin&logoColor=F5A524" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-0B0E14?style=for-the-badge&logo=maildotru&logoColor=F5A524" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-16181B?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-16181B?style=flat-square" alt="Email" /></a>
   -->
 </p>
 
@@ -23,38 +23,38 @@ I don't stick to one stack. A good share of my recent work is **C# and .NET**, b
 I am a curious person; therefore, I want to learn many languages, and many more to come! 
 The next step is more in-depth cybersecurity.
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.webp" /><img src="assets/stats-dark.webp" width="100%" alt="5 apps in public repos, 7 pull requests merged upstream, 590+ automated tests, 3 platforms: web, iOS and PLC" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.webp" /><img src="assets/stats-light.webp" width="100%" alt="7 apps in public repos, 7 pull requests merged upstream, 840+ automated tests, 4 platforms: web, iOS, desktop and PLC" /></picture>
 
-## Featured work
+## Selected work
 
-<a href="https://github.com/Sadraiii/CodeQuest"><picture><source media="(prefers-color-scheme: light)" srcset="assets/codequest-light.webp" /><img src="assets/codequest-dark.webp" width="100%" alt="CodeQuest: a programming academy built as an RPG, in .NET 10 and Blazor, with a sandboxed Python and C# runner." /></picture></a>
+<a href="https://github.com/Sadraiii/CodeQuest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codequest-dark.webp" /><img src="assets/codequest-light.webp" width="100%" alt="CodeQuest: a programming academy dressed up as an RPG. .NET 10, Blazor, EF Core, SQLite, Roslyn." /></picture></a>
+
+<a href="https://github.com/Sadraiii/JobHunter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/jobhunter-dark.webp" /><img src="assets/jobhunter-light.webp" width="100%" alt="JobHunter: my job search assistant for the Danish market. Next.js, TypeScript, PostgreSQL, Prisma, Claude API." /></picture></a>
+
+<a href="https://github.com/Sadraiii/Sandsynlighedsregning"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sandsynlighedsregning-dark.webp" /><img src="assets/sandsynlighedsregning-light.webp" width="100%" alt="Sandsynlighedsregning: an offline study app for DTU course 02405, with 720 past exam questions. Python, FastAPI, React, Tauri." /></picture></a>
 
 <p>
-  <a href="https://github.com/Sadraiii/API-Architect"><picture><source media="(prefers-color-scheme: light)" srcset="assets/api-architect-light.webp" /><img src="assets/api-architect-dark.webp" width="49%" alt="API Architect: import, test and design APIs, then generate C# from them. ASP.NET Core, React, PostgreSQL." /></picture></a>
-  <a href="https://github.com/Sadraiii/Overlo4d"><picture><source media="(prefers-color-scheme: light)" srcset="assets/overlo4d-light.webp" /><img src="assets/overlo4d-dark.webp" width="49%" alt="Overlo4d: gym, food and sleep tracking for iPhone with widgets and Apple Health. Swift." /></picture></a>
+  <a href="https://github.com/Sadraiii/Overlo4d"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/overlo4d-dark.webp" /><img src="assets/overlo4d-light.webp" width="49%" alt="Overlo4d: gym, food and sleep tracker for iPhone. Swift, SwiftUI, WidgetKit, HealthKit." /></picture></a>
+  <a href="https://github.com/Sadraiii/API-Architect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/api-architect-dark.webp" /><img src="assets/api-architect-light.webp" width="49%" alt="API-Architect: import, test and design APIs, then generate .NET code. ASP.NET Core, React, PostgreSQL." /></picture></a>
 </p>
 <p>
-  <a href="https://github.com/Sadraiii/BastionTD"><picture><source media="(prefers-color-scheme: light)" srcset="assets/bastiontd-light.webp" /><img src="assets/bastiontd-dark.webp" width="49%" alt="Bastion TD: pixel-art tower defense for iPhone where every sprite and sound is made in code. Swift and SpriteKit." /></picture></a>
-  <a href="https://github.com/Sadraiii/outdooroffice"><picture><source media="(prefers-color-scheme: light)" srcset="assets/outdooroffice-light.webp" /><img src="assets/outdooroffice-dark.webp" width="49%" alt="Outdoor Office: events, check-ins and reminders for an outdoor training community. React, TypeScript, Firebase." /></picture></a>
+  <a href="https://github.com/Sadraiii/BastionTD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bastiontd-dark.webp" /><img src="assets/bastiontd-light.webp" width="49%" alt="BastionTD: pixel-art tower defense for iPhone, every sprite and sound made in code. Swift, SpriteKit." /></picture></a>
+  <a href="https://github.com/Sadraiii/outdooroffice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/outdooroffice-dark.webp" /><img src="assets/outdooroffice-light.webp" width="49%" alt="outdooroffice: events, check-ins and reminders for an outdoor training community. React, Firebase." /></picture></a>
 </p>
 
 ## Open source
 
-I play World of Warcraft, and I contribute to the tools its community runs on.
+I play World of Warcraft, and fix things in the tools people play it with.
 
 <p>
-  <a href="https://github.com/BigWigsMods/BigWigs/pulls?q=is%3Apr+is%3Amerged+author%3ASadraiii"><picture><source media="(prefers-color-scheme: light)" srcset="assets/oss-bigwigs-light.webp" /><img src="assets/oss-bigwigs-dark.webp" width="32%" alt="BigWigs: 4 merged pull requests" /></picture></a>
-  <a href="https://github.com/WoWAnalyzer/WoWAnalyzer/pulls?q=is%3Apr+is%3Amerged+author%3AMahmud17"><picture><source media="(prefers-color-scheme: light)" srcset="assets/oss-wowanalyzer-light.webp" /><img src="assets/oss-wowanalyzer-dark.webp" width="32%" alt="WoWAnalyzer: 2 merged pull requests" /></picture></a>
-  <a href="https://github.com/ArcSim/ArcUI/pull/4"><picture><source media="(prefers-color-scheme: light)" srcset="assets/oss-arcui-light.webp" /><img src="assets/oss-arcui-dark.webp" width="32%" alt="ArcUI: 1 merged pull request" /></picture></a>
+  <a href="https://github.com/BigWigsMods/BigWigs/pulls?q=is%3Apr+is%3Amerged+author%3ASadraiii"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-bigwigs-dark.webp" /><img src="assets/oss-bigwigs-light.webp" width="32%" alt="BigWigs: 4 merged pull requests" /></picture></a>
+  <a href="https://github.com/WoWAnalyzer/WoWAnalyzer/pulls?q=is%3Apr+is%3Amerged+author%3AMahmud17"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-wowanalyzer-dark.webp" /><img src="assets/oss-wowanalyzer-light.webp" width="32%" alt="WoWAnalyzer: 2 merged pull requests" /></picture></a>
+  <a href="https://github.com/ArcSim/ArcUI/pull/4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-arcui-dark.webp" /><img src="assets/oss-arcui-light.webp" width="32%" alt="ArcUI: 1 merged pull request" /></picture></a>
 </p>
 
-## Beyond the code
+## Tools
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/areas-light.webp" /><img src="assets/areas-dark.webp" width="100%" alt="Back ends and APIs, front ends, native iOS, developer tooling, industrial automation, cloud and serverless" /></picture>
-
-## Stack
-
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.webp" /><img src="assets/stack-dark.webp" width="100%" alt="Shipped in public projects: C#, .NET, Blazor, TypeScript, React, Swift, PostgreSQL, SQLite, Firebase, Tailwind, Vite, Docker, GitHub Actions, Lua. Day job: Python, FastAPI, React, Git, Beckhoff TwinCAT, OPC UA, servo drives. Exploring: Cloudflare Workers, MCP. Code by language: Swift 58.8%, C# 18.5%, TypeScript 15.2%." /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.webp" /><img src="assets/tools-light.webp" width="100%" alt="Most days: C#, .NET, TypeScript, React, Next.js, Blazor. Also shipped: Python, FastAPI, Swift, Tauri, Lua, Firebase. Data: PostgreSQL, SQLite, Prisma. Shipping: Docker, GitHub Actions, Git. At work: Beckhoff TwinCAT, OPC UA, servo drives. Learning: security. Code by language: Swift 44.5%, TypeScript 21.6%, Python 14.5%, C# 14.0%." /></picture>
 
 ## Activity
 
@@ -67,4 +67,4 @@ I play World of Warcraft, and I contribute to the tools its community runs on.
 <img src="metrics.svg" width="100%" alt="GitHub activity: contributions calendar, languages and recent activity (generated daily)" />
 -->
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.webp" /><img src="assets/footer-dark.webp" width="100%" alt="Thanks for stopping by. Denmark, English and Danish." /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.webp" /><img src="assets/footer-light.webp" width="100%" alt="Drawn by Mahmud Al-Asadi. Rev. December 2026. Thanks for stopping by." /></picture>
