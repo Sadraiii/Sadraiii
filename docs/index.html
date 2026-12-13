@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahmud Al-Asadi · Automation engineer who writes software</title>
+<meta name="description" content="Portfolio of Mahmud Al-Asadi, an automation engineer in Denmark who builds software: a programming academy built as an RPG, a Danish job search assistant, an offline study app, and iOS apps.">
+<meta name="author" content="Mahmud Al-Asadi">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
+<!-- CUSTOMIZE: if you move the site (e.g. to a Sadraiii.github.io repo or your own domain), update these three URLs -->
+<link rel="canonical" href="https://sadraiii.github.io/Sadraiii/">
+<meta property="og:url" content="https://sadraiii.github.io/Sadraiii/">
+<meta property="og:image" content="https://sadraiii.github.io/Sadraiii/img/og.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mahmud Al-Asadi">
+<meta property="og:description" content="Automation engineer in Denmark. By day, the machines that grow silicon crystals. The rest of the time, software.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+
+<header class="wrap top">
+  <a class="mark" href="./">Mahmud Al-Asadi<span>.</span></a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#open-source">Open source</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- ===== Intro ===== -->
+  <div class="hero">
+    <div>
+      <h1>I build the software around machines. And plenty without them.</h1>
+      <p class="lede">Electrical and automation engineer in Denmark who ended up writing a lot of software.</p>
+      <p>By day I work on the machines that grow silicon crystals: <strong>PLCs, servo drives, OPC UA</strong>, and the tools people use to keep an eye on them. The rest of the time I build apps end to end, from the database to the screen.</p>
+      <p>Most of it is <strong>C# and .NET</strong> or <strong>TypeScript and React</strong>, with detours into <strong>Swift</strong>, <strong>Python</strong> and <strong>Lua</strong> when the problem calls for it.</p>
+    </div>
+
+    <figure class="fz">
+      <div class="paper">
+        <svg viewBox="0 0 400 540" role="img" aria-labelledby="fz-t">
+          <title id="fz-t">Line drawing of float-zone crystal growth: a polysilicon feed rod on top, a flat RF coil melting a narrow zone, and a single crystal growing below it from a seed.</title>
+          <defs>
+            <pattern id="poly" width="10" height="10" patternUnits="userSpaceOnUse">
+              <path class="hatch" d="M0 10 L10 0 M-2 2 L2 -2 M8 12 L12 8"/>
+            </pattern>
+            <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+          </defs>
+          <!-- feed rod -->
+          <rect x="160" y="28" width="80" height="204" fill="url(#poly)"/>
+          <path class="ink" d="M160 232 V28 H240 V232"/>
+          <path class="thin" d="M152 28 H248" stroke-dasharray="3 3"/>
+          <!-- molten zone -->
+          <ellipse class="halo" cx="200" cy="264" rx="78" ry="34" filter="url(#blur)"/>
+          <path class="zone" d="M160 232 Q200 246 240 232 C238 246 225 253 222 261 V268 C226 279 240 286 250 293 Q200 283 150 293 C160 286 174 279 178 268 V261 C175 253 162 246 160 232 Z"/>
+          <!-- crystal, cone, neck, seed -->
+          <path class="ink" d="M150 293 Q200 283 250 293 V430 C250 452 214 470 204 482 V506 M150 293 V430 C150 452 186 470 196 482 V506"/>
+          <path class="thin" d="M166 300 V424" opacity=".7"/>
+          <rect class="ink" x="186" y="506" width="28" height="20"/>
+          <!-- RF coil, drawn over the neck -->
+          <rect x="96" y="258" width="80" height="9" fill="var(--sheet)"/>
+          <rect x="224" y="258" width="80" height="9" fill="var(--sheet)"/>
+          <rect class="coil" x="96" y="258" width="80" height="9"/>
+          <rect class="coil" x="224" y="258" width="80" height="9"/>
+          <path class="rf" d="M304 262 H346 V196"/>
+          <!-- callouts -->
+          <path class="thin" d="M200 120 H120 L106 106 H12"/><text x="12" y="100">Feed rod, polysilicon</text>
+          <path class="thin" d="M346 196 V176 H392"/><text x="392" y="170" text-anchor="end">RF power</text>
+          <path class="thin" d="M232 250 L300 226 H392"/><text x="392" y="220" text-anchor="end">Molten zone</text>
+          <path class="thin" d="M96 263 H66 L52 278 H12"/><text x="12" y="272">RF coil</text>
+          <path class="thin" d="M150 380 H12"/><text x="12" y="374">Single crystal</text>
+          <path class="thin" d="M214 516 H392"/><text x="392" y="510" text-anchor="end">Seed</text>
+          <!-- travel -->
+          <path class="thin" d="M330 330 V420 M324 410 L330 420 L336 410"/><text x="342" y="380">Travel</text>
+        </svg>
+      </div>
+      <figcaption><b>Fig. 1</b>Float-zone growth, the process I work on. The coil melts a thin band of the rod, and the silicon below it freezes as one crystal.</figcaption>
+    </figure>
+  </div>
+
+  <dl class="titleblock">
+    <div><dt class="label">Based in</dt><dd>Denmark</dd></div>
+    <div><dt class="label">Day job</dt><dd>Automation, float-zone silicon</dd></div>
+    <div><dt class="label">Speaks</dt><dd>Danish, English</dd></div>
+    <div class="now"><dt class="label">Newest</dt><dd>JobHunter, Dec 2026</dd></div>
+  </dl>
+
+  <!-- ===== Selected work ===== -->
+  <section id="work" aria-labelledby="work-h">
+    <div class="head"><h2 id="work-h">Selected work</h2><p>Everything here is in a public repo.</p></div>
+
+    <article class="lead">
+      <a class="shot" href="https://github.com/Sadraiii/CodeQuest"><img src="img/codequest.webp" width="1400" height="868" alt="CodeQuest dashboard: hero card with level and XP, the next lesson, and the quest map" loading="lazy"></a>
+      <div>
+        <p class="label">Learning platform</p>
+        <h3><a href="https://github.com/Sadraiii/CodeQuest">CodeQuest</a></h3>
+        <p class="desc">A programming academy dressed up as an RPG. You clear lessons, write real Python and C# in the browser, and fight bosses that quiz you on what you've learned.</p>
+        <p class="note">The interesting part is running code from strangers safely: every run gets its own process with limits on time, CPU, memory and output.</p>
+        <ul class="stack"><li>.NET 10</li><li>Blazor</li><li>EF Core</li><li>SQLite</li><li>Roslyn</li></ul>
+      </div>
+    </article>
+
+    <article class="spec">
+      <div>
+        <p class="label">Web app · newest</p>
+        <h3><a href="https://github.com/Sadraiii/JobHunter">JobHunter</a></h3>
+        <p class="desc">My own job search assistant for the Danish market. It collects ads, scores each one against my real CV, and helps write applications in Danish that don't sound like a template.</p>
+        <p class="desc">It never sends anything on its own. I read, approve and send every application myself.</p>
+        <ul class="stack"><li>Next.js 16</li><li>TypeScript</li><li>PostgreSQL</li><li>Prisma</li><li>Claude API</li><li>Docker</li></ul>
+      </div>
+      <div>
+        <dl>
+          <dt class="label">Sources</dt><dd>Jobindex through its public RSS feeds. Indeed is assisted: you open the search and import what you like.</dd>
+          <dt class="label">Manners</dt><dd>Reads <code>robots.txt</code> before every request and backs off when a site says no.</dd>
+          <dt class="label">Writing</dt><dd>Three passes: a plan, a Danish draft, then a review that strips claims the CV can't back up.</dd>
+          <dt class="label">Tracking</dt><dd>From new lead to offer, with notes, reminders and a timeline per job.</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="numbers">
+      <p class="label">Desktop app · Python</p>
+      <h3><a href="https://github.com/Sadraiii/Sandsynlighedsregning">Sandsynlighedsregning</a></h3>
+      <div class="figs">
+        <div><b>720</b><span>past exam questions</span></div>
+        <div><b>20</b><span>exam sittings, 2003 to 2025</span></div>
+        <div><b>689</b><span>with the official answer</span></div>
+        <div><b class="hot">0</b><span>network connections allowed</span></div>
+      </div>
+      <div class="cols">
+        <p class="desc">An offline study app for DTU's probability course, 02405. Paste a question and it finds the matching one in the old exams, with the official answer and the page of the worked solution it came from.</p>
+        <div>
+          <p class="desc">It isn't a chatbot. If no official answer exists, it says so instead of guessing. A Windows installer bundles everything, OCR included.</p>
+          <ul class="stack"><li>Python</li><li>FastAPI</li><li>PyMuPDF</li><li>React</li><li>Tauri</li></ul>
+        </div>
+      </div>
+    </article>
+
+    <div class="pair">
+      <article>
+        <a class="shot phones" href="https://github.com/Sadraiii/Overlo4d" aria-hidden="true" tabindex="-1">
+          <img src="img/overlo4d-workout.webp" width="360" height="779" alt="" loading="lazy">
+          <img src="img/overlo4d-home.webp" width="360" height="779" alt="" loading="lazy">
+          <img src="img/overlo4d-progress.webp" width="360" height="779" alt="" loading="lazy">
+        </a>
+        <p class="label">iPhone app</p>
+        <h3><a href="https://github.com/Sadraiii/Overlo4d">Overlo4d</a></h3>
+        <p class="desc">Gym, food and sleep in one tracker, with Home Screen widgets, a rest timer on the Lock Screen and Apple Health sync. The logic lives in a plain Swift package with 370+ tests.</p>
+        <ul class="stack"><li>Swift</li><li>SwiftUI</li><li>WidgetKit</li><li>HealthKit</li></ul>
+      </article>
+      <article>
+        <a class="shot frame" href="https://github.com/Sadraiii/API-Architect" aria-hidden="true" tabindex="-1"><img src="img/api-architect.webp" width="1200" height="712" alt="" loading="lazy"></a>
+        <p class="label">Developer tool</p>
+        <h3><a href="https://github.com/Sadraiii/API-Architect">API-Architect</a></h3>
+        <p class="desc">A local workbench for APIs. Import an OpenAPI spec, send requests to localhost, design a new API and download it as a .NET project, or generate a typed C# client.</p>
+        <ul class="stack"><li>ASP.NET Core</li><li>React</li><li>TypeScript</li><li>PostgreSQL</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Other projects ===== -->
+  <section aria-labelledby="more-h">
+    <div class="head"><h2 id="more-h">Also built</h2><p>Smaller, finished, still worth a look.</p></div>
+    <ul class="rows">
+      <li><span class="name"><a href="https://github.com/Sadraiii/BastionTD">BastionTD</a></span><p>Pixel-art tower defense for iPhone. Every sprite, the font and all the chiptune sound are generated in code.</p><span class="tag">Swift, SpriteKit</span></li>
+      <li><span class="name"><a href="https://github.com/Sadraiii/outdooroffice">outdooroffice</a></span><p>Events, check-ins and waitlists for the outdoor training community I train with, with push reminders.</p><span class="tag">React, Firebase</span></li>
+      <li><span class="name">Work tools</span><p>Drive monitoring and plant-floor dashboards for the day job. Those repos are private, so no links, but I'm happy to talk about them.</p><span class="tag">React, FastAPI, OPC UA</span></li>
+    </ul>
+  </section>
+
+  <!-- ===== Open source ===== -->
+  <section id="open-source" aria-labelledby="oss-h">
+    <div class="head"><h2 id="oss-h">Open source</h2><p>I play World of Warcraft, and fix things in the tools people play it with.</p></div>
+    <div class="oss">
+      <div>
+        <h3><a href="https://github.com/BigWigsMods/BigWigs">BigWigs</a></h3>
+        <p class="what">Boss-encounter addon · Lua</p>
+        <ul>
+          <li><a href="https://github.com/BigWigsMods/BigWigs/pull/2734">#2734</a>Search box for the sound pickers</li>
+          <li><a href="https://github.com/BigWigsMods/BigWigs/pull/2754">#2754</a>Uncapped unfiltered sound list</li>
+          <li><a href="https://github.com/BigWigsMods/BigWigs/pull/2757">#2757</a>Aligned boss statistics table</li>
+          <li><a href="https://github.com/BigWigsMods/BigWigs/pull/2762">#2762</a>Fix for empty search results</li>
+        </ul>
+      </div>
+      <div>
+        <h3><a href="https://github.com/WoWAnalyzer/WoWAnalyzer">WoWAnalyzer</a></h3>
+        <p class="what">Combat-log analysis site · TypeScript</p>
+        <ul>
+          <li><a href="https://github.com/WoWAnalyzer/WoWAnalyzer/pull/7880">#7880</a>Brewmaster personal-best comparison</li>
+          <li><a href="https://github.com/WoWAnalyzer/WoWAnalyzer/pull/7883">#7883</a>DPS stat backed by Warcraft Logs</li>
+        </ul>
+      </div>
+      <div>
+        <h3><a href="https://github.com/ArcSim/ArcUI">ArcUI</a></h3>
+        <p class="what">UI addon · Lua</p>
+        <ul>
+          <li><a href="https://github.com/ArcSim/ArcUI/pull/4">#4</a>Castbar optimizations and per-zone resource colors</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" aria-labelledby="about-h">
+    <div class="head"><h2 id="about-h">About</h2></div>
+    <div class="about">
+      <div>
+        <p>I'm an electrical engineer working in industrial automation. The machines I look after grow silicon crystals, which means a lot of PLC code, servo drives and data moving over OPC UA. Sooner or later someone needs a screen to see what's going on, and a lot of my software starts there.</p>
+        <p>These days I write as much software as I wire. I like projects where the hard part is real: running untrusted code safely, keeping an app honest about what it doesn't know, or making a game whose art is all code.</p>
+        <p>I'm curious by default, so the list of languages keeps growing. Next up is security, properly and in depth.</p>
+      </div>
+      <dl class="tools">
+        <dt class="label">Most days</dt><dd>C#, .NET, TypeScript, React</dd>
+        <dt class="label">At work</dt><dd>TwinCAT, OPC UA, servo drives, Python, FastAPI</dd>
+        <dt class="label">Mobile</dt><dd>Swift, SwiftUI, SpriteKit</dd>
+        <dt class="label">Data</dt><dd>PostgreSQL, SQLite, EF Core, Prisma</dd>
+        <dt class="label">Shipping</dt><dd>Docker, GitHub Actions, Firebase, Tauri</dd>
+        <dt class="label">Learning</dt><dd>Security</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div>
+      <div>
+        <h2>Say hello</h2>
+        <p>GitHub is the easiest way to reach me right now.</p>
+      </div>
+      <div class="links">
+        <a href="https://github.com/Sadraiii">github.com/Sadraiii</a>
+        <!-- CUSTOMIZE: add these when you're ready
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">LinkedIn</a>
+        <a href="mailto:YOUR-EMAIL">Email</a>
+        -->
+      </div>
+    </div>
+    <p class="label" style="margin-top:28px">Rev. December 2026 · Plain HTML and CSS, no JavaScript</p>
+  </div>
+</footer>
+</body>
+</html>
