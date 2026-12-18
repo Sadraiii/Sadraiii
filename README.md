@@ -63,8 +63,5 @@ I play World of Warcraft, and I contribute to the tools its community runs on.
   <img src="https://raw.githubusercontent.com/Sadraiii/Sadraiii/output/snake.svg" width="100%" alt="Contribution graph being eaten by a snake" />
 </picture>
 
-<!-- Uncomment once the METRICS_TOKEN secret is set and the Metrics workflow has run:
-<img src="metrics.svg" width="100%" alt="GitHub activity: contributions calendar, languages and recent activity (generated daily)" />
--->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.webp" /><img src="assets/footer-dark.webp" width="100%" alt="Thanks for stopping by. Denmark, English and Danish." /></picture>
